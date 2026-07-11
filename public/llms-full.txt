@@ -2,13 +2,13 @@
 
 Galboa Bicycles is a bicycle shop located in Kanyon Orot, Or Akiva. The store is situated within a shopping mall environment and operates during standard retail hours. It offers phone and WhatsApp contact options, suggesting a customer-friendly, accessible service approach for cycling enthusiasts in the Or Akiva area.
 
-Source: https://-c4587f28.zappy5.app
+Source: https://example.com
 
 ---
 
 ## הדרך שלך לדווש רחוק מתחילה פה — אופניים בגלבוע
 
-URL: https://-c4587f28.zappy5.app
+URL: https://example.com
 Description: מחפשים חנות אופניים באור עקיבא? בואו לקניון אורות לגלות אופניים חשמליים, אופני הרים וקורקינטים חשמליים עם שירות אישי. צרו קשר בוואטסאפ עוד היום!
 
 הדרך שלך לדווש רחוק מתחילה פה — אופניים בגלבוע
@@ -712,7 +712,7 @@ Description: מחפשים חנות אופניים באור עקיבא? בואו 
 
 ## מדיניות פרטיות
 
-URL: https://-c4587f28.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -977,7 +977,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-c4587f28.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -1251,7 +1251,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-c4587f28.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -1544,7 +1544,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה שפניתם אלינו | אופניים בגלבוע
 
-URL: https://-c4587f28.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: אופניים בגלבוע - תודה שפניתם אלינו | אופניים בגלבוע
 
 תודה שפניתם אלינו | אופניים בגלבוע
